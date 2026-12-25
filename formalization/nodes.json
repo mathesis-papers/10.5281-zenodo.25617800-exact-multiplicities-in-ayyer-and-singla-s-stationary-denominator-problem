@@ -1,0 +1,115 @@
+{
+  "nodes": [
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s1",
+      "contributor": null,
+      "identity": "collected:ayyer-singla-2019-stationary-denominator-factorization:2:s1",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "ee4601fbbbdee9b9942514460e812a4bc5b6a07b",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/ee4601fbbbdee9b9942514460e812a4bc5b6a07b/D5/S3/StatisticalMechanics/AyyerSingla/StationaryDenominator.lean"
+      },
+      "lineage": "collected:ayyer-singla-2019-stationary-denominator-factorization:s1",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "ayyer-singla-2019-stationary-denominator-factorization",
+      "scope": "in_scope",
+      "statement": "On a finite commutative ring with identity, add a uniform element with\nprobability $0<\\alpha\\le1$ and multiply by a uniform element otherwise,\nindependently at each step. Write $R=\\prod_{i\\in K}R_i$ with\n$R_i$ local, maximal ideal $\\mathfrak m_i$, residue field size $q_i$ and\n$h_i=\\min\\{h\\ge1:\\mathfrak m_i^h=0\\}$. For\n$\\varnothing\\ne S\\subseteq K$ put\n\\[\n c_S=\\prod_{i\\in S}(1-q_i^{-1}),\\qquad\n d_S=\\sum_{i\\in S}(h_i-1),\\qquad\n C=\\{c_S:\\varnothing\\ne S\\subseteq K\\}.\n\\]\nThe uniform chain has a unique stationary law. Its monic least common\ndenominator over $\\mathbb Q[X]$, with $X$ representing $\\alpha$, is\n\\[\n D_{\\mathbb Q}(X)=\\prod_{c\\in C}(X+c^{-1}-1)^{\\,1+\\max_{S:\\,c_S=c}d_S}.\n\\]",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Exact multiplicities in Ayyer and Singla's stationary denominator problem",
+      "toolchain": null,
+      "version": 2,
+      "work": "ayyer-singla-2019-stationary-denominator-factorization"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s2",
+      "contributor": null,
+      "identity": "collected:ayyer-singla-2019-stationary-denominator-factorization:2:s2",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "ee4601fbbbdee9b9942514460e812a4bc5b6a07b",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/ee4601fbbbdee9b9942514460e812a4bc5b6a07b/D5/S3/StatisticalMechanics/AyyerSingla/StationaryDenominator.lean"
+      },
+      "lineage": "collected:ayyer-singla-2019-stationary-denominator-factorization:s2",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "ayyer-singla-2019-stationary-denominator-factorization",
+      "scope": "in_scope",
+      "statement": "Let $R=\\prod_{i\\in K}R_i$ be a finite product of finite commutative chain\nrings with residue field sizes $q_i$ and maximal ideal nilpotency indices\n$h_i$. At each step add a uniform element with probability\n$0<\\alpha\\le1$ or multiply by a uniform element otherwise, independently.\nLet $P\\in\\mathbb Z[X]$ be the positive-leading primitive associate\nof the monic rational least common denominator of the stationary masses\nas functions of $X=\\alpha$. Their least denominator over $\\mathbb Z[X]$\nwith positive leading coefficient is\n\\[\n D_{\\mathbb Z}(X)=\n \\left(\\prod_{i\\in K}q_i^{h_i-1}\\right)\n \\gcd\\left(\\prod_{i\\in K} q_i,\\prod_{i\\in K}(q_i-1)\\right)P(X).\n\\]",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Exact multiplicities in Ayyer and Singla's stationary denominator problem",
+      "toolchain": null,
+      "version": 2,
+      "work": "ayyer-singla-2019-stationary-denominator-factorization"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s3",
+      "contributor": null,
+      "identity": "collected:ayyer-singla-2019-stationary-denominator-factorization:2:s3",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "ee4601fbbbdee9b9942514460e812a4bc5b6a07b",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/ee4601fbbbdee9b9942514460e812a4bc5b6a07b/D5/S3/StatisticalMechanics/AyyerSingla/StationaryDenominator.lean"
+      },
+      "lineage": "collected:ayyer-singla-2019-stationary-denominator-factorization:s3",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "ayyer-singla-2019-stationary-denominator-factorization",
+      "scope": "in_scope",
+      "statement": "Let $m=\\prod_{p\\in K}p^{e_p}$ be a positive integer with prime set $K$.\nFor the walk on $\\mathbb Z/m\\mathbb Z$ with uniform addition of probability\n$0<\\alpha\\le1$ and uniform multiplication otherwise, set\n$m_S=\\prod_{p\\in S}p$, $u_S=\\prod_{p\\in S}(p-1)$,\n$g_S=\\gcd(m_S,u_S)$, $L_S=m_S-u_S+u_S X$ and\n$r_S=1+\\sum_{p\\in S}(e_p-1)$. The monic rational and positive-leading\nintegral least denominators of the stationary masses in $X=\\alpha$ are\n\\[\n D_{\\mathbb Q}=\\prod_{\\varnothing\\ne S\\subseteq K}(L_S/u_S)^{r_S},\n \\qquad\n D_{\\mathbb Z}=\\frac{m}{m_K}g_K\n \\prod_{\\varnothing\\ne S\\subseteq K}(L_S/g_S)^{r_S}.\n\\]",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Exact multiplicities in Ayyer and Singla's stationary denominator problem",
+      "toolchain": null,
+      "version": 2,
+      "work": "ayyer-singla-2019-stationary-denominator-factorization"
+    }
+  ]
+}

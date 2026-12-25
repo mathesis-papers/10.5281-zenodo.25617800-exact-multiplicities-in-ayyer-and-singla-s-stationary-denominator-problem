@@ -1,0 +1,14 @@
+{
+  "doi": null,
+  "reading": {
+    "en": "https://papers.trureturing.org/10.5281-zenodo.25617800-exact-multiplicities-in-ayyer-and-singla-s-stationary-denominator-problem/en/",
+    "zh": "https://papers.trureturing.org/10.5281-zenodo.25617800-exact-multiplicities-in-ayyer-and-singla-s-stationary-denominator-problem/zh/"
+  },
+  "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25617800-exact-multiplicities-in-ayyer-and-singla-s-stationary-denominator-problem",
+  "schema": "mathesis.materials.v1",
+  "site_url": "https://papers.trureturing.org/10.5281-zenodo.25617800-exact-multiplicities-in-ayyer-and-singla-s-stationary-denominator-problem/",
+  "slides": [],
+  "version": 2,
+  "visualizations": [],
+  "work": "ayyer-singla-2019-stationary-denominator-factorization"
+}

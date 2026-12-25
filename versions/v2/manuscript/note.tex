@@ -1,0 +1,306 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\usepackage{xurl}
+\hypersetup{pdftitle={Exact multiplicities in Ayyer and Singla's stationary denominator problem},pdfauthor={Haobo Ma; Wenlin Zhang},pdfsubject={Random motion on finite rings; CC BY 4.0}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\title{Exact multiplicities in Ayyer and Singla's stationary denominator problem}
+\author{Haobo Ma\\\small ChronoAI Pte Ltd, Singapore
+\and Wenlin Zhang\\\small National University of Singapore\\\small ChronoAI Pte Ltd, Singapore}
+\date{20 December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We answer Ayyer and Singla's open question (arXiv:1605.05089v4,
+\S7, p.~23) by extending their triangular recursion to an exact description
+of the linear factors of the stationary denominator for the uniform walk on
+a finite commutative ring with identity.
+The unit proportions of the local factors determine the roots. The
+nilpotency indices of their maximal ideals determine the multiplicities,
+even when several subsets give the same root. For products of chain rings,
+including all integer residue rings, we also determine the least integer
+multiplier of the primitive product.
+\end{abstract}
+
+\section{The partition function}
+
+Ayyer and Singla write of the uniform walk \cite[\S7, p.~23]{AS},
+\begin{quote}
+In all the cases that we have looked at, the partition function factorizes
+completely in terms of factors linear in $\alpha$. Why this factorization
+happens is an open question.
+\end{quote}
+Their recurrence explains splitting. Counting products that remain nonzero
+in specified components gives the precise orders of the poles.
+
+At each step on a finite ring $R$ with identity, add an independent uniform element
+with probability $\alpha$, or multiply on the right by one with probability
+$1-\alpha$, where $0<\alpha\le1$. This is the uniform chain
+of \cite[(2.1)--(2.4), pp.~2--3]{AS}. Its partition function is the least
+common denominator of the stationary masses.
+
+Write $\pi_\alpha(x)$ for the stationary mass at $x$. For $A=\mathbb Q$ or
+$\mathbb Z$, say that $D\in A[X]$ clears the law if for each $x$ there is a
+polynomial $N_x\in A[X]$ satisfying
+$D(\alpha)\pi_\alpha(x)=N_x(\alpha)$ throughout the interval.
+We seek a nonzero such $D$ dividing every other one, monic over $\mathbb Q$
+and with positive leading coefficient over $\mathbb Z$.
+
+Ayyer and Singla's recursion \cite[Corollary 2.5, p.~5]{AS} and
+its analogue \cite[Corollary 3.3, p.~8]{II} already imply
+splitting. Indeed, $y$ times a uniform element is uniform on $yR$ since the
+additive map $r\mapsto yr$ has equal nonempty fibre sizes. Addition resets
+the state to the uniform law. Thus
+\[
+ \pi_\alpha(x)=\frac{\alpha}{|R|}+
+ (1-\alpha)\sum_{y:\,yR\supseteq xR}\frac{\pi_\alpha(y)}{|yR|}.
+\]
+Here $x\in yR$ is equivalent to $xR\subseteq yR$. The mass is constant on
+the generators of each principal right ideal $I$. Moving the terms with
+$yR=I$ to the left introduces the coefficient
+$1-(1-\alpha)n_I/|I|$, where $n_I$ counts those generators.
+It is positive since $1\le n_I\le |I|$. Solving in decreasing order of
+ideal size gives rational functions whose reduced denominators divide the
+product of these linear factors, one per ideal. This also gives
+splitting for uniform multiplication in the noncommutative model of
+\cite[p.~2]{II}, on either side by passage to the opposite ring.
+To find which factors survive, we isolate events that force individual poles.
+
+\section{Exact multiplicities}
+
+A finite commutative ring is Artinian, hence a product of local rings
+with nilpotent maximal ideals. The zero ring is the empty product.
+
+\begin{theorem}\label{thm:main}
+On a finite commutative ring with identity, add a uniform element with
+probability $0<\alpha\le1$ and multiply by a uniform element otherwise,
+independently at each step. Write $R=\prod_{i\in K}R_i$ with
+$R_i$ local, maximal ideal $\mathfrak m_i$, residue field size $q_i$ and
+$h_i=\min\{h\ge1:\mathfrak m_i^h=0\}$. For
+$\varnothing\ne S\subseteq K$ put
+\[
+ c_S=\prod_{i\in S}(1-q_i^{-1}),\qquad
+ d_S=\sum_{i\in S}(h_i-1),\qquad
+ C=\{c_S:\varnothing\ne S\subseteq K\}.
+\]
+The uniform chain has a unique stationary law. Its monic least common
+denominator over $\mathbb Q[X]$, with $X$ representing $\alpha$, is
+\[
+ D_{\mathbb Q}(X)=\prod_{c\in C}(X+c^{-1}-1)^{\,1+\max_{S:\,c_S=c}d_S}.
+\]
+\end{theorem}
+\begin{proof}
+Let $Y_n$ be the product of $n$ independent uniform elements and let $\nu_n$
+be its law. Conditioning on the most recent addition gives
+\begin{equation}\label{eq:reset}
+ \pi_\alpha=\alpha\sum_{n\ge1}(1-\alpha)^{n-1}\nu_n .
+\end{equation}
+Indeed the weights sum to one, and one multiplication takes $\nu_n$ to
+$\nu_{n+1}$, so the mixture is stationary. Iterating the balance equation
+$k$ times leaves a remainder of total mass $(1-\alpha)^k$ for any stationary
+law, proving uniqueness even without commutativity. At $\alpha=1$ the law
+is $\nu_1$.
+
+Fix a component $i$ and write $c_i=1-1/q_i$ for its unit proportion.
+For $x\ne0$ in $R_i$ let $a_{j,x}$ be the probability that a product of
+$j$ independent uniform nonunits and one independent uniform unit equals $x$.
+When $n\ge h_i$, a nonzero product contains at most $h_i-1$ nonunits and
+at least one unit. Conditional on their positions the unit factors multiply
+to a uniform unit. Thus
+\[
+ \Pr(Y_{n,i}=x)=c_i^n P_{i,x}(n),\qquad
+ P_{i,x}(n)=\sum_{j=0}^{h_i-1}\binom nj
+       \left(\frac{1-c_i}{c_i}\right)^j a_{j,x}.
+\]
+The sum $P_i=\sum_{x\ne0}P_{i,x}$ has degree exactly $h_i-1$ and positive
+leading coefficient. Indeed $\mathfrak m_i^{h_i-1}\ne0$ guarantees a
+nonzero product of $h_i-1$ nonunits, since such products generate that
+ideal. For a field the empty product is $1$.
+
+Coordinates are independent for fixed $n$. For a zero coordinate use
+$1-c_i^nP_i(n)$ and for a nonzero one use the preceding formula.
+Expanding shows that each mass for sufficiently large $n$ is a sum of
+terms $c_S^n P(n)$ with $\deg P\le d_S$, possibly with a constant term.
+In the variable $z=1-X$, a term $c^nP(n)$ of polynomial degree $d$
+gives a pole of order exactly $d+1$ at $z=1/c$ in the series with
+weights $z^{n-1}$. Indeed, expand $P$ in the binomial basis and differentiate
+the geometric series to obtain
+\[
+ \sum_{n\ge0}\binom nj t^n=\frac{t^j}{(1-t)^{j+1}}.
+\]
+Dropping finitely many terms and shifting by one power leaves this pole
+unchanged. The constant sequence contributes a pole at $z=1$ cancelled
+by the prefactor $1-z$ in \eqref{eq:reset}. This proves the upper bound.
+
+For each nonempty $S$ sum the stationary masses over states nonzero in
+every coordinate of $S$. For large $n$ the corresponding probability under
+$\nu_n$ is exactly $c_S^n\prod_{i\in S}P_i(n)$, of polynomial degree $d_S$.
+Since $c_S<1$, the prefactor preserves the pole. Any common denominator
+must clear this sum, as equality on the interval determines a rational
+function. Taking the largest order at each distinct pole proves the formula.
+\end{proof}
+
+\section{The integer multiplier}
+
+For squarefree $m$ with prime set $K$, Ayyer and Singla describe an
+\emph{empirical observation} \cite[\S7, p.~23]{AS}. With
+$m_S=\prod_{p\in S}p$ and $u_S=\prod_{p\in S}(p-1)$ their proposed product is
+\[
+ \prod_{\varnothing\ne S\subseteq K}(m_S-u_S+u_S X).
+\]
+We include $K$ itself, as required already for prime $m$.
+McNew's inclusion-exclusion calculation for absorption modulo squarefree
+$m$ \cite[proof of Theorem 3.1, p.~5]{M} gives the probability of
+survival after $n$ draws as a signed sum of $(u_S/m_S)^n$.
+We will need individual point probabilities, including for moduli with repeated prime factors.
+
+A finite commutative chain ring is a finite nonzero commutative ring
+with identity whose ideals are linearly ordered. Its unique maximal
+ideal $\mathfrak m$ is principal, since the principal ideals in it have
+a largest member. If $\mathfrak m=(t)$, each nonzero element is a unit
+times $t^b$ for a unique $0\le b<h$, where $h$ is the nilpotency index.
+Indeed take the largest $b$ such that the element belongs to $\mathfrak m^b$.
+We call $b$ its valuation.
+
+\begin{theorem}\label{thm:integer}
+Let $R=\prod_{i\in K}R_i$ be a finite product of finite commutative chain
+rings with residue field sizes $q_i$ and maximal ideal nilpotency indices
+$h_i$. At each step add a uniform element with probability
+$0<\alpha\le1$ or multiply by a uniform element otherwise, independently.
+Let $P\in\mathbb Z[X]$ be the positive-leading primitive associate
+of the monic rational least common denominator of the stationary masses
+as functions of $X=\alpha$. Their least denominator over $\mathbb Z[X]$
+with positive leading coefficient is
+\[
+ D_{\mathbb Z}(X)=
+ \left(\prod_{i\in K}q_i^{h_i-1}\right)
+ \gcd\left(\prod_{i\in K} q_i,\prod_{i\in K}(q_i-1)\right)P(X).
+\]
+\end{theorem}
+
+\begin{proof}
+For $S\subseteq K$ put $M_S=\prod_{i\in S}q_i$, $U_S=\prod_{i\in S}(q_i-1)$,
+$T_S=\prod_{i\in S}q_i^{h_i-1}$ and $g_S=\gcd(M_S,U_S)$.
+Write $z=1-X$. For nonempty $S$ put $A=U_S/g_S$, $B=M_S/g_S$,
+so $c_S=A/B$ in lowest terms. By Theorem~\ref{thm:main},
+$P$ contains $(B-Az)^{1+d_S}$ for each such $S$, with the largest
+power taken once when factors coincide.
+
+In one component omit the index $i$. Each quotient
+$\mathfrak m^b/\mathfrak m^{b+1}$ for $0\le b<h$ has size $q$,
+since multiplication by $t^b$ maps the residue field onto it and
+$t^b\notin\mathfrak m^{b+1}$ by nilpotence. Thus the ring has size
+$q^h$, and valuation $b$ has probability $(1-1/q)q^{-b}$.
+A product has valuation $b<h$ exactly when the valuations sum to $b$.
+There are $\binom{n+b-1}{b}$ weak compositions of $b$ into $n\ge1$
+parts. Multiplication by units preserves the law and acts transitively
+on the $(q-1)q^{h-b-1}$ elements of valuation $b$.
+Dividing by this number and multiplying across components, the probability
+under $\nu_n$ of prescribed nonzero values of valuations $b_i$ on $S$ is
+\[
+ \frac{c_S^n}{T_SU_S} F(n),\qquad
+ F(n)=\prod_{i\in S}\binom{n+b_i-1}{b_i}.
+\]
+For $k=1+\sum_{i\in S}b_i$, the polynomial $F$ has degree $k-1$.
+Hence $H(w)=(1-w)^k\sum_{n\ge1}F(n)w^{n-1}$ lies in $\mathbb Z[w]$
+with degree at most $k-1$. Indeed its coefficients are integers and
+from index $k$ onward they are vanishing $k$th differences.
+Equation~\eqref{eq:reset} now gives the stationary probability
+\[
+ \frac{X}{T_Sg_S}\,
+ \frac{B^{k-1}H(Az/B)}{(B-Az)^k}.
+\]
+The scaled numerator is integral. Since $k\le1+d_S$ and
+$T_Sg_S\mid T_Kg_K$, the claimed polynomial clears this event.
+The empty prescription has mass one. Inclusion-exclusion, writing each
+zero indicator as one minus the sum of nonzero point indicators,
+gives every point mass.
+
+Conversely, take all coordinates equal to $1$. For nonempty $K$
+the formula with $S=K$ gives $X/[T_Kg_K(B-Az)]$, also the unit
+formula of \cite[Corollary 5.4]{AS}. Since $B>A$, the denominator
+is coprime to $X$ in $\mathbb Z[X]$. Thus any integral clearer $D$
+is divisible by $T_Kg_K$. The quotient still clears the law over
+$\mathbb Q$, so $P$ divides it integrally by Gauss's lemma.
+For empty $K$ the unique mass is one.
+\end{proof}
+
+\begin{corollary}
+Let $m=\prod_{p\in K}p^{e_p}$ be a positive integer with prime set $K$.
+For the walk on $\mathbb Z/m\mathbb Z$ with uniform addition of probability
+$0<\alpha\le1$ and uniform multiplication otherwise, set
+$m_S=\prod_{p\in S}p$, $u_S=\prod_{p\in S}(p-1)$,
+$g_S=\gcd(m_S,u_S)$, $L_S=m_S-u_S+u_S X$ and
+$r_S=1+\sum_{p\in S}(e_p-1)$. The monic rational and positive-leading
+integral least denominators of the stationary masses in $X=\alpha$ are
+\[
+ D_{\mathbb Q}=\prod_{\varnothing\ne S\subseteq K}(L_S/u_S)^{r_S},
+ \qquad
+ D_{\mathbb Z}=\frac{m}{m_K}g_K
+ \prod_{\varnothing\ne S\subseteq K}(L_S/g_S)^{r_S}.
+\]
+\end{corollary}
+\begin{proof}
+The Chinese remainder factors are chain rings with $q_p=p$ and $h_p=e_p$.
+The ratios $u_S/m_S$ determine $S$ by the argument of Erd\H{o}s,
+Luca and Pomerance \cite[\S2, proof of Lemma 1]{ELP}.
+The largest prime in $S$ survives in the reduced denominator since
+it exceeds every factor $p-1$. Remove its contribution and repeat
+until the ratio is one. The two theorems now give the formulas.
+\end{proof}
+
+For squarefree $m$ the proposed product is therefore correct up to
+rational scale. Its ratio to the integral minimum is
+$(\prod_{S\ne\varnothing}g_S)/g_K$. At $m=30$ the proper subsets
+$\{2,3\}$ and $\{2,5\}$ each contribute $2$, all other proper
+subsets contribute $1$, and the ratio is $4$.
+At $m=36$ the integral denominator is $12(X+1)^2(X+2)^3(2X+1)^2$.
+For a single chain ring Theorem~\ref{thm:integer} gives
+$q^{h-1}(1+(q-1)X)^h$, as in \cite[Theorem 5.8, p.~20 and \S7, p.~23]{AS}.
+
+\paragraph{Formal statements.}
+\begingroup\raggedright
+For finite commutative rings the Lean declaration
+\href{https://github.com/the-omega-institute/trureturing/blob/ee4601fbbbdee9b9942514460e812a4bc5b6a07b/D5/S3/StatisticalMechanics/AyyerSingla/StationaryDenominator.lean}{\texttt{StationaryDenominator.result}}
+proves existence, uniqueness, rational representation and splitting.
+For squarefree moduli the declaration
+\href{https://github.com/the-omega-institute/trureturing/blob/ee4601fbbbdee9b9942514460e812a4bc5b6a07b/D5/S3/StatisticalMechanics/AyyerSingla/SquarefreeDenominators.lean}{\texttt{SquarefreeDenominators.squarefree\_denominators}}
+proves both minimality statements. The general multiplicity formula and
+the integral formula for products of chain rings have written proofs,
+as does the right-ideal argument. The accompanying \texttt{check.py}
+compares both formulas with direct solutions of the balance equations
+for products of residue rings.\par\endgroup
+
+\begin{thebibliography}{9}
+\bibitem{AS} A. Ayyer and P. Singla, \emph{Random motion on finite rings, I:
+commutative rings}, Algebras and Representation Theory \textbf{23} (2020),
+583--604. \href{https://doi.org/10.1007/s10468-019-09864-w}{doi:10.1007/s10468-019-09864-w}.
+Locators refer to \href{https://arxiv.org/pdf/1605.05089v4}{arXiv:1605.05089v4}.
+\bibitem{II} A. Ayyer and P. Singla, \emph{Random motion on finite rings, II:
+Noncommutative rings}, \href{https://arxiv.org/pdf/1807.04082v2}{arXiv:1807.04082v2} (2019).
+\bibitem{ELP} P. Erd\H{o}s, F. Luca and C. Pomerance,
+\href{https://math.dartmouth.edu/~carlp/PDF/gcdnphin14.pdf}{\emph{On the proportion of numbers coprime to a given integer}},
+CRM Proceedings and Lecture Notes \textbf{46} (2008), 47--64.
+\bibitem{M} N. McNew, \emph{Random multiplicative walks on the residues modulo $n$},
+\href{https://arxiv.org/pdf/1608.05898v1}{arXiv:1608.05898v1} (2016).
+\end{thebibliography}
+
+\smallskip
+\noindent\small Copyright \copyright\ 2026 Haobo Ma and Wenlin Zhang.
+Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).
+\end{document}

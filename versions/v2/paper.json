@@ -1,0 +1,69 @@
+{
+  "files": {
+    "pdf": {
+      "bytes": 75746,
+      "matches_public": true,
+      "path": "paper.pdf",
+      "public_sha256": "576816bff24bf3a1f33a5822226fe5d426ede9047626013e647f1518451404b4",
+      "sha256": "576816bff24bf3a1f33a5822226fe5d426ede9047626013e647f1518451404b4"
+    },
+    "source": {
+      "bytes": 7840,
+      "matches_public": true,
+      "path": "source.archive",
+      "public_sha256": "fa27744e296dabe52f92a239c2b4eb7828b50337ab02694eee7b62ce66b8516d",
+      "sha256": "fa27744e296dabe52f92a239c2b4eb7828b50337ab02694eee7b62ce66b8516d"
+    }
+  },
+  "source_identity": "Mathesis public projection",
+  "work": {
+    "abstract_text": "We answer Ayyer and Singla's open question (arXiv:1605.05089v4, §7, p. 23) by extending their triangular recursion to an exact description of the linear factors of the stationary denominator for the uniform walk on a finite commutative ring with identity. The unit proportions of the local factors determine the roots. The nilpotency indices of their maximal ideals determine the multiplicities, even when several subsets give the same root. For products of chain rings, including all integer residue rings, we also determine the least integer multiplier of the primitive product.",
+    "authors": [
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore",
+        "name": "Haobo Ma"
+      },
+      {
+        "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+        "name": "Wenlin Zhang"
+      }
+    ],
+    "concept_doi": null,
+    "current_version": 2,
+    "doi": null,
+    "kind": "note",
+    "lean_source": {
+      "revision": "ee4601fbbbdee9b9942514460e812a4bc5b6a07b",
+      "url": "https://github.com/the-omega-institute/trureturing/blob/ee4601fbbbdee9b9942514460e812a4bc5b6a07b/D5/S3/StatisticalMechanics/AyyerSingla/StationaryDenominator.lean"
+    },
+    "license": "CC-BY-4.0",
+    "msc": [],
+    "pdf": {
+      "bytes": 75746,
+      "sha256": "576816bff24bf3a1f33a5822226fe5d426ede9047626013e647f1518451404b4",
+      "url": "/api/v1/collected-papers/ayyer-singla-2019-stationary-denominator-factorization/files/pdf?version=2"
+    },
+    "previous_version": null,
+    "publication": "public",
+    "published_on": "2026-12-25T00:58:56.229185965Z",
+    "record": "ayyer-singla-2019-stationary-denominator-factorization",
+    "repository_name": "10.5281-zenodo.25617800-exact-multiplicities-in-ayyer-and-singla-s-stationary-denominator-problem",
+    "source": {
+      "bytes": 7840,
+      "sha256": "fa27744e296dabe52f92a239c2b4eb7828b50337ab02694eee7b62ce66b8516d",
+      "url": "/api/v1/collected-papers/ayyer-singla-2019-stationary-denominator-factorization/files/source?version=2"
+    },
+    "title": "Exact multiplicities in Ayyer and Singla's stationary denominator problem",
+    "versions": [
+      {
+        "changelog": null,
+        "previous_version": null,
+        "published_on": "2026-12-25T00:58:56.229185965Z",
+        "revision": "2",
+        "version": 2,
+        "version_label": null
+      }
+    ],
+    "work": "ayyer-singla-2019-stationary-denominator-factorization"
+  }
+}
