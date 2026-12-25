@@ -5,13 +5,15 @@
 We answer Ayyer and Singla's open question (arXiv:1605.05089v4, §7, p. 23) by extending their triangular recursion to an exact description of the linear factors of the stationary denominator for the uniform walk on a finite commutative ring with identity. The unit proportions of the local factors determine the roots. The nilpotency indices of their maximal ideals determine the multiplicities, even when several subsets give the same root. For products of chain rings, including all integer residue rings, we also determine the least integer multiplier of the primitive product.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.25617801](https://doi.org/10.5281/zenodo.25617801)
+- Concept DOI: [https://doi.org/10.5281/zenodo.25617800](https://doi.org/10.5281/zenodo.25617800)
 - License: CC-BY-4.0
 - Version: 2
 - Mathesis record: [ayyer-singla-2019-stationary-denominator-factorization](https://mathesis-omega-research.apps.chrono-ai.fun/papers/ayyer-singla-2019-stationary-denominator-factorization?version=2)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). Exact multiplicities in Ayyer and Singla's stationary denominator problem. Mathesis, version 2. https://mathesis-omega-research.apps.chrono-ai.fun/papers/ayyer-singla-2019-stationary-denominator-factorization?version=2
+Haobo Ma, Wenlin Zhang (2026). Exact multiplicities in Ayyer and Singla's stationary denominator problem. Mathesis, version 2. https://doi.org/10.5281/zenodo.25617801
 
 ## Statement progress
 
